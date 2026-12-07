@@ -181,6 +181,10 @@ select:focus {
   outline: none;
   border-color: var(--input-focus-border);
 }
+/* Chromium paints a caret in the placeholder of an unfocused field when a click beside it focuses dockview's panel container. */
+::placeholder {
+  user-select: none;
+}
 /* Disabled text inputs / selects read as deactivated (mirrors button:disabled).
  * Without this a disabled <input> keeps its normal chrome — e.g. the Commits
  * graph "lane width" field when linked to the line height. */

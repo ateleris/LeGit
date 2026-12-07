@@ -12,6 +12,11 @@ lives in the git log and the GitHub release notes.
 
 ## [Unreleased]
 
+### Fixed
+
+- Clicking just beside an empty text field (for example above the commit
+  message box) no longer shows a blinking caret in its placeholder text
+
 ## [1.7.0] - 2026-11-27
 
 ### Added
